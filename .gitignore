@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.local
+node_modules/
+.next/
+*.tsbuildinfo
+storage/**
+!storage/.gitkeep
+model/checkpoints/*.pt
+model/checkpoints/*.pth
+model/checkpoints/*.ckpt
+vendor/PetFace/

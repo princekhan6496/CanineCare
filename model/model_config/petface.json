@@ -1,0 +1,17 @@
+{
+  "model_name": "PetFace",
+  "architecture": "official ResNet-50 r50(n_classes=512)",
+  "embedding_dimension": 512,
+  "checkpoint_environment_variable": "PETFACE_CHECKPOINT",
+  "default_checkpoint": "../model/checkpoints/dog.pt",
+  "checkpoint_key": "state_dict_backbone",
+  "preprocessing": {
+    "color_space": "RGB",
+    "resize": false,
+    "to_tensor": true,
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225],
+    "alignment": "AnyFace five keypoints and official dog source template"
+  },
+  "license_note": "Official PetFace dataset, code and pretrained weights are for non-commercial research purposes only; verify current upstream terms."
+}
